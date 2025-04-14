@@ -1,0 +1,3 @@
+Welcome to the CNN-Based-Image-Predictor wiki!. The project revolves around CNN. It uses CNN for image classification and having ReLu as activation function for the rest of the network. Dataset has been taken from [https://www.kaggle.com/datasets/muratkokludataset/rice-image-dataset](url) and two of the categories has been used. Training and Testing images have been segregated with 20 % as testing dataset. Further Deep CNNs can also be used to check for enhanced accuracy. 
+Training Dataset: [https://drive.google.com/drive/folders/1LbxvQ1NbpUHLe4hLjSafOn-Ptw7JrX57?usp=sharing](url)
+Test Dataset: [https://drive.google.com/drive/folders/1XQcXTbA4KsPlAbRe7Szl_K1YA_a-3G5x?usp=sharing](url) 
